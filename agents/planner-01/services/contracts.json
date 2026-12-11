@@ -2,11 +2,21 @@
   "id": "did:agent:web:raw.githubusercontent.com:Kanzo-Tech:did-agent-poc:main:demo:controller:planner-01#contracts",
   "agent": "did:agent:web:raw.githubusercontent.com:Kanzo-Tech:did-agent-poc:main:demo:controller:planner-01",
   "type": "AgentContractService",
-  "description": "Public summary of contracts associated with the demonstration agent.",
-  "disclosure": "summary-only",
+  "description": "Public contract index associated with the demonstration agent.",
+  "disclosure": "public-contract",
   "summary": {
     "completed": 0,
     "failed": 0
   },
-  "contracts": []
+  "contracts": [
+    {
+      "id": "https://raw.githubusercontent.com/Kanzo-Tech/did-agent-demo-identities/main/agents/planner-01/contracts/agent-contract-v1.jsonld",
+      "type": "AgentContract",
+      "href": "https://raw.githubusercontent.com/Kanzo-Tech/did-agent-demo-identities/main/agents/planner-01/contracts/agent-contract-v1.jsonld",
+      "contractVersion": "1.0",
+      "agentProfile": [
+        "basic"
+      ]
+    }
+  ]
 }
