@@ -1,0 +1,12 @@
+@prefix ac: <urn:kanzo:agent-contract:v1#> .
+@prefix ag: <urn:kanzo:did-agent:v1#> .
+
+<https://raw.githubusercontent.com/Kanzo-Tech/did-agent-demo-identities/main/agents/planner-01/contracts/agent-contract-v1.jsonld> a ac:AgentContract ;
+  ac:agent <did:agent:web:raw.githubusercontent.com:Kanzo-Tech:did-agent-poc:main:demo:controller:planner-01> ;
+  ac:controller <did:web:raw.githubusercontent.com:Kanzo-Tech:did-agent-poc:main:demo:controller> ;
+  ag:agentProfile "basic" ;
+  ac:interactionService <did:agent:web:raw.githubusercontent.com:Kanzo-Tech:did-agent-poc:main:demo:controller:planner-01#interaction> ;
+  ac:credentialService <did:agent:web:raw.githubusercontent.com:Kanzo-Tech:did-agent-poc:main:demo:controller:planner-01#credentials> ;
+  ac:contractService <did:agent:web:raw.githubusercontent.com:Kanzo-Tech:did-agent-poc:main:demo:controller:planner-01#contracts> ;
+  ac:contractVersion "1.0" ;
+  ac:description "Agente de planificación de la demostración; publica su identidad y sus puntos de consulta para facilitar la evaluación externa de su contrato." .

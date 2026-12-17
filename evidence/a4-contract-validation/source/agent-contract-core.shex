@@ -1,0 +1,14 @@
+PREFIX ac: <urn:kanzo:agent-contract:v1#>
+PREFIX ag: <urn:kanzo:did-agent:v1#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+<urn:kanzo:agent-contract:v1#AgentContractShape> {
+  ac:agent IRI {1} ;
+  ac:controller IRI {1} ;
+  ag:agentProfile ["basic"] {1} ;
+  ac:interactionService IRI {1} ;
+  ac:credentialService IRI {1} ;
+  ac:contractService IRI {1} ;
+  ac:contractVersion xsd:string {1} ;
+  ac:description xsd:string {1}
+}

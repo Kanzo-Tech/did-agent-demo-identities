@@ -1,0 +1,8 @@
+C0_valid: SHACL=True, ShEx=True, enlace=True
+C1_missing_description: SHACL=False, ShEx=False, enlace=True
+C2_literal_credential_service: SHACL=False, ShEx=False, enlace=False
+C3_missing_interaction_service: SHACL=False, ShEx=False, enlace=False
+C4_wrong_profile: SHACL=False, ShEx=False, enlace=False
+C5_duplicate_version: SHACL=False, ShEx=False, enlace=True
+C6_wrong_controller: SHACL=True, ShEx=True, enlace=False
+OK: 7/7 veredictos reproducidos; 5/5 diagnósticos; cadena DID/contrato conservada

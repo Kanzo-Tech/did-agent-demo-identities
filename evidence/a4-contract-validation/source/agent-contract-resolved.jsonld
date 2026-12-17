@@ -1,0 +1,44 @@
+{
+  "@context": {
+    "ac": "urn:kanzo:agent-contract:v1#",
+    "AgentContract": "ac:AgentContract",
+    "agent": {
+      "@id": "ac:agent",
+      "@type": "@id"
+    },
+    "controller": {
+      "@id": "ac:controller",
+      "@type": "@id"
+    },
+    "agentProfile": {
+      "@id": "urn:kanzo:did-agent:v1#agentProfile",
+      "@container": "@set"
+    },
+    "interactionService": {
+      "@id": "ac:interactionService",
+      "@type": "@id"
+    },
+    "credentialService": {
+      "@id": "ac:credentialService",
+      "@type": "@id"
+    },
+    "contractService": {
+      "@id": "ac:contractService",
+      "@type": "@id"
+    },
+    "contractVersion": "ac:contractVersion",
+    "description": "ac:description"
+  },
+  "@id": "https://raw.githubusercontent.com/Kanzo-Tech/did-agent-demo-identities/main/agents/planner-01/contracts/agent-contract-v1.jsonld",
+  "@type": "AgentContract",
+  "agent": "did:agent:web:raw.githubusercontent.com:Kanzo-Tech:did-agent-poc:main:demo:controller:planner-01",
+  "controller": "did:web:raw.githubusercontent.com:Kanzo-Tech:did-agent-poc:main:demo:controller",
+  "agentProfile": [
+    "basic"
+  ],
+  "interactionService": "did:agent:web:raw.githubusercontent.com:Kanzo-Tech:did-agent-poc:main:demo:controller:planner-01#interaction",
+  "credentialService": "did:agent:web:raw.githubusercontent.com:Kanzo-Tech:did-agent-poc:main:demo:controller:planner-01#credentials",
+  "contractService": "did:agent:web:raw.githubusercontent.com:Kanzo-Tech:did-agent-poc:main:demo:controller:planner-01#contracts",
+  "contractVersion": "1.0",
+  "description": "Agente de planificación de la demostración; publica su identidad y sus puntos de consulta para facilitar la evaluación externa de su contrato."
+}

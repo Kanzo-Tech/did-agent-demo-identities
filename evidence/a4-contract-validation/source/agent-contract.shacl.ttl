@@ -1,0 +1,36 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix shui: <http://www.w3.org/ns/shacl-ui/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix ac: <urn:kanzo:agent-contract:v1#> .
+@prefix ag: <urn:kanzo:did-agent:v1#> .
+
+ac:identityGroup a sh:PropertyGroup ; rdfs:label "Identidad y perfil"@es ; sh:order 1 .
+ac:servicesGroup a sh:PropertyGroup ; rdfs:label "Servicios publicados"@es ; sh:order 2 .
+ac:descriptionGroup a sh:PropertyGroup ; rdfs:label "Contenido del contrato"@es ; sh:order 3 .
+
+ac:AgentContractShape a sh:NodeShape ;
+  sh:targetClass ac:AgentContract ;
+  sh:property ac:agentField, ac:controllerField, ac:profileField,
+              ac:interactionField, ac:credentialsField, ac:contractsField,
+              ac:versionField, ac:descriptionField .
+
+ac:agentField sh:path ac:agent ; sh:group ac:identityGroup ; sh:order 1 ;
+  sh:name "DID del agente"@es ; sh:nodeKind sh:IRI ; sh:minCount 1 ; sh:maxCount 1 .
+ac:controllerField sh:path ac:controller ; sh:group ac:identityGroup ; sh:order 2 ;
+  sh:name "DID del controlador"@es ; sh:nodeKind sh:IRI ; sh:minCount 1 ; sh:maxCount 1 .
+ac:profileField sh:path ag:agentProfile ; sh:group ac:identityGroup ; sh:order 3 ;
+  sh:name "Perfil del agente"@es ; sh:in ( "basic" ) ; sh:minCount 1 ; sh:maxCount 1 ;
+  sh:hasValue "basic" .
+ac:interactionField sh:path ac:interactionService ; sh:group ac:servicesGroup ; sh:order 1 ;
+  sh:name "Servicio de interacción"@es ; sh:nodeKind sh:IRI ; sh:minCount 1 ; sh:maxCount 1 .
+ac:credentialsField sh:path ac:credentialService ; sh:group ac:servicesGroup ; sh:order 2 ;
+  sh:name "Servicio de credenciales"@es ; sh:nodeKind sh:IRI ; sh:minCount 1 ; sh:maxCount 1 .
+ac:contractsField sh:path ac:contractService ; sh:group ac:servicesGroup ; sh:order 3 ;
+  sh:name "Servicio de contratos"@es ; sh:nodeKind sh:IRI ; sh:minCount 1 ; sh:maxCount 1 .
+ac:versionField sh:path ac:contractVersion ; sh:group ac:descriptionGroup ; sh:order 1 ;
+  sh:name "Versión contractual"@es ; sh:datatype xsd:string ; sh:minCount 1 ; sh:maxCount 1 .
+ac:descriptionField sh:path ac:description ; sh:group ac:descriptionGroup ; sh:order 2 ;
+  sh:name "Descripción del contrato"@es ; sh:description "Complete el alcance de la interacción declarada por el titular."@es ;
+  sh:datatype xsd:string ; sh:minCount 1 ; sh:maxCount 1 ;
+  shui:editor shui:TextAreaEditor .
